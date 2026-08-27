@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mouseactions",
+  "version": "${version}",
+  "name": "Mouse Actions",
+  "description": "Enhances inventory management with the mouse: right-drag to refill, left-drag to gather or mass quick-move, and scroll-wheel item transfer. A self-contained, client-side equivalent of Mouse Tweaks.",
+  "authors": [
+    "guiduc"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mouseactions/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.guiduc.mouseactions.MouseActionsClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "mouseactions.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
